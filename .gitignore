@@ -1,0 +1,17 @@
+credentials.txt
+server.log
+.venv/
+__pycache__/
+*.pyc.venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs / secrets
+server.log
+credentials.txt
+
+# macOS
+.DS_Store
